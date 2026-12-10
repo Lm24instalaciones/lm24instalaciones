@@ -23,21 +23,14 @@
       overflow: hidden;
     }
 
-    /* LOGO PLACEHOLDER (MISMO CONTENEDOR, LOGO COMO FONDO) */
-    .logo-placeholder {
-      width: 220px;
-      height: 70px;
-      margin: 0 auto 15px auto;
+    /* Logotipo de L&M */
+    .logo-real {
+      display: block;
+      width: min(160px, 100%);
+      height: auto;
+      margin: 0 auto 15px;
       border-radius: 8px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-      animation: fadeIn 1s ease-in-out;
-
-      /* LOGO */
-      background:
-        url("img/logo-lm24.png") center / contain no-repeat,
-        linear-gradient(135deg, #777, #999);
-
-      color: transparent; /* ocultamos el texto */
     }
 
     /* NAVIGATION */
@@ -132,7 +125,7 @@
 <body>
 
 <header>
-  <div class="logo-placeholder">LM Instalaciones</div>
+  <img class="logo-real" src="img/logo-lm24.png?v=2" alt="L&amp;M Instalaciones" width="1024" height="1024">
   <p>Electricidad · Climatización · Renovación de Aire · Mantenimiento en Valencia y alrededores</p>
   <a href="#presupuestos">Presupuesto rápido</a>
 </header>
