@@ -1,221 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LM Instalaciones | Electricidad, Climatización y Mantenimiento Valencia</title>
-  <meta name="description" content="LM Instalaciones: instalaciones eléctricas, climatización, renovación de aire y mantenimiento profesional en Valencia y alrededores. Presupuestos sin compromiso." />
-  <meta name="keywords" content="instalaciones eléctricas Valencia, climatización Valencia, renovación de aire Valencia, mantenimiento Valencia" />
-
-  <style>
-    /* RESET */
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Arial', sans-serif; background-color: #f0f0f0; color: #333; }
-
-    /* HEADER */
-    header {
-      background: linear-gradient(135deg, #3b3b3b, #555555);
-      color: #fff;
-      padding: 50px 20px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Logotipo de L&M */
-    .logo-real {
-      display: block;
-      width: min(160px, 100%);
-      height: auto;
-      margin: 0 auto 15px;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-
-    /* NAVIGATION */
-    nav {
-      background: linear-gradient(90deg, #2e2e2e, #3b3b3b);
-      padding: 12px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-    nav a {
-      color: #fff;
-      margin: 0 18px;
-      text-decoration: none;
-      font-weight: bold;
-      padding-bottom: 4px;
-      position: relative;
-      transition: all 0.3s ease;
-    }
-    nav a::after {
-      content: '';
-      position: absolute;
-      width: 0;
-      height: 2px;
-      left: 0;
-      bottom: -2px;
-      background-color: #25D366;
-      transition: width 0.3s;
-    }
-    nav a:hover::after { width: 100%; }
-    nav a:hover { color: #25D366; }
-
-    main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
-
-    section {
-      background-color: #fff;
-      padding: 40px;
-      margin-bottom: 35px;
-      border-radius: 10px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
-      transition: transform 0.3s;
-    }
-    section:hover { transform: translateY(-2px); }
-
-    h2 { color: #3b3b3b; font-size: 28px; margin-bottom: 18px; }
-    p, li { font-size: 16px; line-height: 1.7; }
-    ul { padding-left: 20px; }
-
-    .trabajos-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
-      gap: 18px;
-      margin-top: 20px;
-    }
-    .trabajo-item { overflow: hidden; border: 1px solid #ddd; border-radius: 8px; }
-    .trabajo-item img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
-    .trabajo-item figcaption { padding: 12px; font-weight: bold; }
-
-    /* CTA */
-    .cta {
-      background-color: #3b3b3b;
-      color: #fff;
-      text-align: center;
-      padding: 45px;
-      border-radius: 10px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
-    }
-    .cta a {
-      display: inline-block;
-      margin-top: 18px;
-      background-color: #25D366;
-      color: #fff;
-      padding: 16px 28px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      box-shadow: 0 3px 8px rgba(0,0,0,0.25);
-      transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .cta a:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
-    }
-
-    /* CONTACT */
-    .contacto-info p { margin: 8px 0; font-weight: bold; }
-
-    /* Animación */
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    @media (max-width: 600px) {
-      nav a { display: block; margin: 10px 0; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L&amp;M Instalaciones | Electricidad, climatización y placas solares en Valencia</title>
+<meta name="description" content="L&M Instalaciones y Mantenimiento en Valencia y alrededores. Electricidad, climatización, ventilación, mantenimiento y energía solar fotovoltaica. Solicita presupuesto por WhatsApp.">
+<meta name="theme-color" content="#131b20">
+<link rel="canonical" href="https://lm24instalaciones.github.io/lm24instalaciones/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="L&M Instalaciones y Mantenimiento | Valencia">
+<meta property="og:description" content="Electricidad, climatización, placas solares y mantenimiento. Cuéntanos qué necesitas y pide presupuesto por WhatsApp.">
+<meta property="og:image" content="https://lm24instalaciones.github.io/lm24instalaciones/img/ejemplo-fotovoltaica.webp">
+<link rel="stylesheet" href="web-lm-v4.css">
+<script src="presupuesto-v4.js" defer></script>
 </head>
-
 <body>
-
-<header>
-  <img class="logo-real" src="img/logo-lm24.png?v=3" alt="L&amp;M Instalaciones y Mantenimiento" width="700" height="448">
-  <p>Electricidad · Climatización · Renovación de Aire · Mantenimiento en Valencia y alrededores</p>
-  <a href="#presupuestos">Presupuesto rápido</a>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio">
+      <img src="img/logo-lm24.png?v=3" alt="" width="700" height="448">
+      <span><strong>L&amp;M Instalaciones</strong><small>Instalaciones y mantenimiento</small></span>
+    </a>
+    <a class="top-phone" href="tel:+34651920389">651 920 389</a>
+    <nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#solar">Fotovoltaica</a><a href="#trabajos">Galería</a><a href="#contacto">Contacto</a></nav>
+  </div>
 </header>
-
-<nav>
-  <a href="#inicio">Inicio</a>
-  <a href="#servicios">Servicios</a>
-  <a href="#trabajos">Instalaciones</a>
-  <a href="#testimonios">Testimonios</a>
-  <a href="#contacto">Contacto</a>
-</nav>
-
-<main>
-
-<section id="inicio">
-  <h2>Profesionales en instalaciones y mantenimiento en Valencia</h2>
-  <p>En <strong>LM Instalaciones</strong> nos especializamos en instalaciones eléctricas, sistemas de climatización, renovación de aire y trabajos de mantenimiento tanto para particulares como empresas en Valencia y alrededores. Ofrecemos un servicio serio, eficiente y adaptado a normativa vigente.</p>
-</section>
-
-<section id="servicios">
-  <h2>Servicios</h2>
-  <ul>
-    <li>Instalaciones eléctricas en viviendas y locales</li>
-    <li>Climatización: aire acondicionado y sistemas térmicos</li>
-    <li>Renovación y calidad del aire</li>
-    <li>Mantenimiento preventivo y correctivo</li>
-    <li>Reparaciones y mejoras de instalaciones existentes</li>
-  </ul>
-</section>
-
-<section id="trabajos">
-  <h2>Ejemplos de instalaciones</h2>
-  <p>Imágenes ilustrativas de los tipos de instalación que realizamos. No son fotografías de trabajos propios.</p>
-  <div class="trabajos-grid">
-    <figure class="trabajo-item">
-      <img src="img/ejemplo-electricidad.webp" alt="Ejemplo de un cuadro eléctrico de distribución" width="840" height="560" loading="lazy" decoding="async">
-      <figcaption>Cuadros e instalaciones eléctricas</figcaption>
-    </figure>
-    <figure class="trabajo-item">
-      <img src="img/ejemplo-climatizacion.webp" alt="Ejemplo de un equipo de aire acondicionado mural" width="840" height="560" loading="lazy" decoding="async">
-      <figcaption>Montaje de aire acondicionado</figcaption>
-    </figure>
-    <figure class="trabajo-item">
-      <img src="img/ejemplo-ventilacion.webp" alt="Ejemplo de conductos metálicos de ventilación" width="840" height="560" loading="lazy" decoding="async">
-      <figcaption>Ventilación y renovación de aire</figcaption>
-    </figure>
-  </div>
-</section>
-<section id="testimonios">
-  <h2>Lo que dicen nuestros clientes</h2>
-  <p>“Rápidos, profesionales y muy atentos. Recomiendo LM Instalaciones 100%.” – Juan P.</p>
-  <p>“Excelente trabajo en climatización, dejaron todo perfecto.” – Marta L.</p>
-</section>
-
-<section id="presupuestos" class="cta">
-  <h2>Presupuesto sin compromiso</h2>
-  <p>Contacta directamente con nosotros y te asesoramos sin compromiso en Valencia y alrededores.</p>
-  <a href="https://wa.me/34651920389" target="_blank">Escríbenos por WhatsApp</a>
-</section>
-
-<section id="contacto">
-  <h2>Contacto</h2>
-  <div class="contacto-info">
-    <p>Teléfono: <a href="tel:+34651920389" style="color:inherit; text-decoration:none;">651 920 389</a></p>
-    <p>Email: <a href="mailto:lm24instalaciones@gmail.com" style="color:inherit; text-decoration:none;">lm24instalaciones@gmail.com</a></p>
-    <p>Ubicación: Valencia y alrededores</p>
-  </div>
-  <form action="mailto:lm24instalaciones@gmail.com" method="post" enctype="text/plain">
-    <input type="text" name="Nombre" placeholder="Tu nombre" required />
-    <input type="email" name="Email" placeholder="Tu email" required />
-    <textarea name="Mensaje" rows="5" placeholder="Describe brevemente tu necesidad" required></textarea>
-    <button type="submit">Enviar mensaje</button>
-  </form>
-</section>
-
+<main id="inicio">
+  <section class="hero" aria-labelledby="titular">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Valencia y alrededores</p>
+        <h1 id="titular">Electricidad, climatización y <em>energía solar.</em></h1>
+        <p class="lead">Instalaciones y mantenimiento para viviendas, locales y comunidades. Cuéntanos qué necesitas y vemos cómo ayudarte.</p>
+        <div class="actions">
+          <a class="button primary" href="#presupuestos">Pedir presupuesto</a>
+          <a class="button outline" href="https://wa.me/34651920389">Abrir WhatsApp</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="img/ejemplo-fotovoltaica.webp" alt="Paneles fotovoltaicos sobre el tejado de una vivienda mediterránea" width="1000" height="667" fetchpriority="high">
+        <figcaption>Energía solar fotovoltaica <span>Imagen ilustrativa</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="servicios" class="section wrap" aria-labelledby="tit-servicios">
+    <p class="eyebrow">Servicios</p>
+    <div class="section-top"><h2 id="tit-servicios">¿Qué necesitas resolver?</h2><p>Elige un servicio y dinos un poco sobre el trabajo. Si necesitas combinar varios, cuéntanoslo.</p></div>
+    <div class="cards">
+      <article class="card"><span class="tag">Electricidad</span><h3>Instalaciones eléctricas</h3><p>Cuadros, iluminación, nuevas líneas y reparaciones en viviendas, locales y zonas comunes.</p><a href="#presupuestos" data-service="Electricidad">Consultar electricidad</a></article>
+      <article class="card"><span class="tag">Clima y aire</span><h3>Climatización y ventilación</h3><p>Montaje y sustitución de aire acondicionado, y soluciones de renovación de aire.</p><a href="#presupuestos" data-service="Climatización o ventilación">Consultar climatización</a></article>
+      <article class="card solar-card"><span class="tag">Energía solar</span><h3>Fotovoltaica</h3><p>Placas solares para autoconsumo en viviendas y negocios. Valoramos cada caso según el consumo y el espacio disponible.</p><a href="#solar">Ver fotovoltaica</a></article>
+      <article class="card"><span class="tag">Mantenimiento</span><h3>Revisiones y reparaciones</h3><p>Mantenimiento preventivo y correctivo de instalaciones eléctricas y de climatización.</p><a href="#presupuestos" data-service="Mantenimiento o avería">Consultar mantenimiento</a></article>
+    </div>
+  </section>
+  <section id="solar" class="solar" aria-labelledby="tit-solar">
+    <div class="wrap solar-grid">
+      <div><p class="eyebrow">Placas solares en Valencia</p><h2 id="tit-solar">¿Tiene sentido poner placas en tu inmueble?</h2><p>Para orientarte, empezamos por cómo y cuándo consumes electricidad, la cubierta disponible y las posibles sombras. Así podemos hablar de una instalación acorde a tu caso antes de decidir cuántos paneles poner.</p><a class="button primary" href="#presupuestos" data-service="Energía solar fotovoltaica">Consultar sobre placas solares</a></div>
+      <div class="solar-check">
+        <h3>Qué nos ayuda a valorar tu caso</h3>
+        <ul><li>El municipio y si es una vivienda o un negocio.</li><li>Una idea de tu consumo eléctrico.</li><li>Una foto del tejado, si la tienes.</li></ul>
+        <p>No hace falta tener todos los datos para preguntar.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="trabajos" aria-labelledby="tit-galeria">
+    <p class="eyebrow">Galería</p><div class="section-top"><h2 id="tit-galeria">Ejemplos de instalaciones</h2><p>Imágenes ilustrativas generadas para mostrar el tipo de instalación. No son fotografías de trabajos propios.</p></div>
+    <div class="gallery">
+      <figure><img src="img/ejemplo-electricidad.webp" alt="Ejemplo de un cuadro eléctrico de distribución" width="840" height="560" loading="lazy" decoding="async"><figcaption>Cuadros eléctricos</figcaption></figure>
+      <figure><img src="img/ejemplo-climatizacion.webp" alt="Ejemplo de un equipo de aire acondicionado mural" width="840" height="560" loading="lazy" decoding="async"><figcaption>Aire acondicionado</figcaption></figure>
+      <figure><img src="img/ejemplo-ventilacion.webp" alt="Ejemplo de conductos metálicos de ventilación" width="840" height="560" loading="lazy" decoding="async"><figcaption>Renovación de aire</figcaption></figure>
+      <figure><img src="img/ejemplo-fotovoltaica.webp" alt="Ejemplo de paneles solares en una cubierta residencial" width="1000" height="667" loading="lazy" decoding="async"><figcaption>Placas solares</figcaption></figure>
+    </div>
+  </section>
+  <section id="presupuestos" class="quote" aria-labelledby="tit-presupuesto">
+    <div class="wrap quote-grid">
+      <div>
+        <p class="eyebrow">Presupuesto</p><h2 id="tit-presupuesto">Cuéntanos qué necesitas.</h2><p>Prepara tu consulta aquí y envíanosla por WhatsApp cuando estés listo. Si prefieres llamar o escribir un correo, tienes los datos debajo.</p>
+        <div class="quote-links"><a href="tel:+34651920389">Llamar: 651 920 389</a><a href="https://wa.me/34651920389">WhatsApp directo</a></div>
+      </div>
+      <div class="quote-box">
+        <form id="form-presupuesto" aria-describedby="ayuda" hidden>
+          <label for="tipo">Servicio</label>
+          <select id="tipo" name="servicio" required>
+            <option value="">Elige un servicio</option><option>Electricidad</option><option>Climatización o ventilación</option><option>Energía solar fotovoltaica</option><option>Mantenimiento o avería</option><option>Otro trabajo</option>
+          </select>
+          <label for="municipio">Municipio</label><input id="municipio" name="municipio" type="text" placeholder="Ej. Valencia" required maxlength="80" autocomplete="address-level2">
+          <label for="detalle">¿Qué necesitas? <span>(opcional)</span></label><textarea id="detalle" name="detalle" rows="3" maxlength="400" placeholder="Ej. Quiero valorar placas solares para mi vivienda."></textarea>
+          <button type="submit" class="button primary">Preparar mensaje de WhatsApp</button>
+          <p id="ayuda">La web no guarda tus datos. El mensaje se abre en WhatsApp para que lo revises y lo envíes tú.</p>
+        </form>
+        <noscript><p>Para escribirnos, abre <a href="https://wa.me/34651920389">WhatsApp directo</a>.</p></noscript>
+      </div>
+    </div>
+  </section>
 </main>
-
-<footer>
-  <p>© 2026 LM Instalaciones · Electricidad, Climatización y Mantenimiento · Valencia y alrededores</p>
+<footer id="contacto">
+  <div class="wrap foot">
+    <div><strong>L&amp;M Instalaciones y Mantenimiento</strong><p>Valencia y alrededores</p></div>
+    <div class="foot-links"><a href="tel:+34651920389">651 920 389</a><a href="mailto:lm24instalaciones@gmail.com">lm24instalaciones@gmail.com</a></div>
+  </div>
 </footer>
-
 </body>
 </html>
